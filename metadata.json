@@ -1,0 +1,6 @@
+{
+  "name": "Indradhanush",
+  "description": "Indradhanush Launcher — a modern Android home screen with frosted glassmorphism UI, Material You dynamic colors, native multi-widget hosting, smart app categories, icon pack support, gesture controls, and Privacy Shield app lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

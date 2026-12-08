@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Indradhanush</string>
+    <string name="launcher_full_name">Indradhanush Launcher</string>
+    <string name="device_admin_label">Indradhanush Screen Lock</string>
+    <string name="device_admin_description">Optional permission used strictly to lock the screen when you double-tap an empty area on the home screen.</string>
+
+    <!-- Navigation & Actions -->
+    <string name="action_search_hint">Search apps, settings, or web…</string>
+    <string name="action_search_apps">Search installed apps…</string>
+    <string name="action_search_widgets">Search widgets…</string>
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_add">Add</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_widgets">Widgets</string>
+    <string name="action_wallpaper">Wallpaper</string>
+    <string name="action_home_settings">Home Settings</string>
+    <string name="action_add_page">Add Page</string>
+    <string name="action_set_default_launcher">Set as Default Home</string>
+    <string name="action_continue_exploring">Continue Exploring</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="action_hide_app">Hide App</string>
+    <string name="action_unhide_app">Unhide App</string>
+    <string name="action_add_to_home">Add to Home Screen</string>
+    <string name="action_add_to_dock">Pin to Dock</string>
+    <string name="action_create_folder">Create Folder</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Welcome to Indradhanush</string>
+    <string name="onboarding_subtitle">A luminous, precision-crafted Android home screen with frosted glassmorphism, native multi-widget grids, smart categories, and Privacy Shield.</string>
+    <string name="onboarding_default_active">Indradhanush is your active default launcher</string>
+
+    <!-- Settings Categories -->
+    <string name="settings_title">Indradhanush Settings</string>
+    <string name="settings_home_screen">Home Screen</string>
+    <string name="settings_app_drawer">App Drawer</string>
+    <string name="settings_widgets">Widgets</string>
+    <string name="settings_icons_themes">Icons &amp; Themes</string>
+    <string name="settings_wallpaper">Wallpaper</string>
+    <string name="settings_gestures">Gestures</string>
+    <string name="settings_folders">Folders</string>
+    <string name="settings_search">Search</string>
+    <string name="settings_backup_restore">Backup &amp; Restore</string>
+    <string name="settings_about">About</string>
+
+    <!-- Material You Weather Widget -->
+    <string name="weather_location_title">Local Weather</string>
+    <string name="weather_location_subtitle">Allow approximate location for live OpenWeatherMap updates</string>
+    <string name="weather_enable_location">Enable</string>
+    <string name="weather_setup_title">OpenWeatherMap Weather</string>
+    <string name="weather_setup_subtitle">Set OPENWEATHER_API_KEY in AI Studio Secrets for live local weather</string>
+    <string name="weather_loading_title">Updating local weather</string>
+    <string name="weather_loading_subtitle">Connecting to OpenWeatherMap…</string>
+    <string name="weather_unavailable_title">Weather unavailable</string>
+    <string name="weather_retry">Retry</string>
+    <string name="weather_refresh_cd">Refresh local weather</string>
+</resources>
